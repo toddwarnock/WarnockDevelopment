@@ -46,7 +46,7 @@ header .btn{min-height:42px;padding:0 16px;white-space:nowrap}
     <a class="logo" href="#top" aria-label="Warnock Development home"><img src="assets/logo-white.png" alt="Warnock Development, LLC"></a>
     <nav aria-label="Main">
       <a href="#services">Services</a>
-      <a href="#process">How it works</a>
+      <a href="gallery.html">Our work</a>
       <a href="#area">Service area</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -146,6 +146,28 @@ header .btn{min-height:42px;padding:0 16px;white-space:nowrap}
 </section>
 
 <style>
+.work{background:var(--navy);color:#fff;padding:0}
+.work .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px;align-items:center;padding-block:56px}
+.work h2{color:#fff}.work p{color:#d6dcea;margin:0 0 22px}
+.work .pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.work .pics img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;display:block}
+</style>
+<section class="work" id="work">
+  <div class="wrap">
+    <div>
+      <h2>See the work</h2>
+      <p>Homesites, lot cleanups, and sod at Camden Country Club and the USC Sumter baseball diamond.</p>
+      <a class="btn" href="gallery.html">View project gallery</a>
+    </div>
+    <a class="pics" href="gallery.html" aria-label="Open the project gallery">
+      <img src="assets/gallery/p3-3-t.webp" alt="Cleared homesite" loading="lazy">
+      <img src="assets/gallery/p7-2-t.webp" alt="Finished infield sod at Riley Park" loading="lazy">
+      <img src="assets/gallery/p4-3-t.webp" alt="Cleared and graded lot in Lugoff" loading="lazy">
+    </a>
+  </div>
+</section>
+
+<style>
 .area{padding:80px 0;background:var(--alt)}
 .area .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px;align-items:center}
 .chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
@@ -215,7 +237,7 @@ footer p{margin:0}
 <footer>
   <div class="wrap">
     <img src="assets/logo-white.png" alt="Warnock Development, LLC">
-    <p>Land clearing · Grading · Forestry mulching · Sod installation · Site prep</p>
+    <p><a href="gallery.html">Our work</a> · Land clearing · Grading · Forestry mulching · Sod installation · Site prep</p>
     <p>&copy; <span id="yr">2026</span> Warnock Development LLC · Camden, SC</p>
   </div>
 </footer>
